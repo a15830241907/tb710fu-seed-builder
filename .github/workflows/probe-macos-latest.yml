@@ -1,0 +1,9 @@
+name: probe-macos-latest
+on:
+  workflow_dispatch:
+jobs:
+  p:
+    runs-on: macos-latest
+    timeout-minutes: 3
+    steps:
+      - run: uname -a && sw_vers
