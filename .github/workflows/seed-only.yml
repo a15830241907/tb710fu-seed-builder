@@ -54,7 +54,7 @@ jobs:
           set -euo pipefail
           EXTRA=()
           if [ "${{ inputs.auto_login }}" = "true" ]; then EXTRA+=(--auto-login); fi
-          python3 tools/ci_userdata.py seed             --data-gib "120"             --data-user "${{ inputs.data_user }}"             "${EXTRA[@]}"             --volume-uuid "A7B710F0-8650-4D27-9A01-26C5035F0001"             --data-seed-max-bytes 0
+          python3 tools/ci_userdata.py seed             --data-gib "165"             --data-user "${{ inputs.data_user }}"             "${EXTRA[@]}"             --volume-uuid "A7B710F0-8650-4D27-9A01-26C5035F0001"             --data-seed-max-bytes 0
       - name: Upload Data seed
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
